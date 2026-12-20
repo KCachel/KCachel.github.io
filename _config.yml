@@ -84,7 +84,7 @@ naver_site_verification  :
 
 # Social Sharing
 twitter:
-  username               : KCachel
+  username               :
 facebook:
   username               :
   app_id                 :
@@ -109,9 +109,8 @@ analytics:
 author:
   name             : "Kathleen Cachel"
   avatar           : "/assets/images/cachel_headshot.png"
-  bio              : "PhD Student Fair and Responsible Data Science."
-  location         : "Massachussetts"
-  email            : kcachel@wpi.edu
+  bio              : "Senior Data Scientist at AdeptID. LLM systems, evaluation, and responsible AI."
+  location         : "Massachusetts"
   github           : "KCachel"
   linkedin         : "kathleencachel/"
   links:
@@ -121,9 +120,6 @@ author:
     - label: "Website"
       icon: "fas fa-fw fa-link"
       # url: "https://your-website.com"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/KathCachel"
     - label: "Facebook"
       icon: "fab fa-fw fa-facebook-square"
       # url: "https://facebook.com/"
