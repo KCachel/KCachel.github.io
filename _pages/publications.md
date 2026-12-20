@@ -21,7 +21,7 @@ comments: true
 
 <ul>
 	<li>
-		Group Fair Rated Preference Aggregation: Ties Are (Mostly) All You Need
+		<a href = "https://dl.acm.org/doi/10.1145/3715275.3732042">Group Fair Rated Preference Aggregation: Ties Are (Mostly) All You Need</a>
 		<br><strong>Kathleen Cachel</strong> and Elke Rundensteiner
 		<br><i>ACM Conference on Fairness, Accountability, and Transparency. (FAccT) 2025 </i>
 	</li>
@@ -130,8 +130,8 @@ comments: true
 		<br>[<a href="https://github.com/KCachel/MANI-Rank">Code</a>] [<a href="https://www.youtube.com/watch?v=RzsKzGti2a4">Video</a>]
 	</li>
 	<li>
-		Are Fair Learning To Rank Models Really Fair? An Analysis Using Inferred Gender
-		<br>Pietrick, Romportl, Smith, Oluseun Olulana, <strong>Kathleen Cachel</strong>, and Elke Rundensteiner
+		<a href = "https://par.nsf.gov/biblio/10399256">Are Fair Learning To Rank Models Really Fair? An Analysis Using Inferred Gender</a>
+		<br>Alexander Pietrick, Alyssa Romportl, Shailen Smith, Oluseun Olulana, <strong>Kathleen Cachel</strong>, and Elke Rundensteiner
 		<br><i>IEEE MIT Undergraduate Research Technology Conference. (URTC) 2022</i>
 		<br>Work from an undergraduate research team I mentored.
 	</li>
